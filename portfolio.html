@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zain Ahmed | Agentic AI & RAG Engineer</title>
+<style>
+:root {
+  --bg: #fafaf7;
+  --surface: #ffffff;
+  --text: #1c1c1a;
+  --muted: #5f5f58;
+  --accent: #c2410c;
+  --border: #e4e2da;
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161614;
+    --surface: #1f1f1c;
+    --text: #f0efe9;
+    --muted: #a3a29a;
+    --accent: #fb923c;
+    --border: #33322e;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+header.hero { padding: 72px 0 48px; }
+.name { font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; margin: 0 0 8px; letter-spacing: -0.02em; }
+.headline { color: var(--accent); font-weight: 600; margin: 0 0 16px; }
+.summary { color: var(--muted); max-width: 680px; margin: 0 0 24px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+.links a {
+  color: var(--text); text-decoration: none; border: 1px solid var(--border);
+  padding: 8px 14px; border-radius: 999px; font-size: 0.95rem; background: var(--surface);
+}
+.links a:hover { border-color: var(--accent); color: var(--accent); }
+h2 { font-size: 1.25rem; margin: 0 0 20px; letter-spacing: -0.01em; }
+section { padding: 32px 0; border-top: 1px solid var(--border); }
+.grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .grid { grid-template-columns: 1fr 1fr; } }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 22px; display: flex; flex-direction: column; gap: 10px;
+}
+.card h3 { margin: 0; font-size: 1.1rem; }
+.card .tag { font-size: 0.8rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
+.card li { margin-bottom: 4px; }
+.stack { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; margin-top: auto; }
+.metrics { display: flex; flex-wrap: wrap; gap: 8px; }
+.metric {
+  font-size: 0.8rem; background: var(--bg); border: 1px solid var(--border);
+  padding: 4px 10px; border-radius: 8px;
+}
+.skills { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .skills { grid-template-columns: 1fr 1fr; } }
+.skills h4 { margin: 0 0 4px; font-size: 0.95rem; }
+.skills p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.edu p, .exp p { color: var(--muted); margin: 4px 0 0; font-size: 0.95rem; }
+.edu h3, .exp h3 { margin: 0; font-size: 1.05rem; }
+footer { padding: 32px 0 48px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1 class="name">Zain Ahmed</h1>
+  <p class="headline">Agentic AI & RAG Engineer</p>
+  <p class="summary">B.Tech Computer Science graduate (2026) building retrieval-augmented generation systems, LLM agents and data-driven tools. I care about answers you can verify, so my projects focus on citations, evaluation and clear business context.</p>
+  <div class="links">
+    <a href="mailto:zain13019@gmail.com">Email</a>
+    <a href="https://github.com/zain8786">GitHub</a>
+    <a href="https://www.linkedin.com/in/zain-ahmed-a5479a27b/">LinkedIn</a>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Featured projects</h2>
+  <div class="grid">
+
+    <article class="card">
+      <span class="tag">RAG · Financial AI</span>
+      <h3>FinSight AI: Financial Intelligence &amp; Research</h3>
+      <p>An AI research system for financial documents that answers complex questions with evidence, not just generated text.</p>
+      <ul>
+        <li>Numerical verification, cross-document agreement checks and citation quality scoring</li>
+        <li>Risk analysis for conflicting figures, missing data and weak source evidence</li>
+        <li>Also built Advanced Financial RAG v3: hybrid BGE and BM25 retrieval fused with RRF, cross-encoder reranking, query rewriting and page-level citations</li>
+      </ul>
+      <div class="stack">Python · Sentence Transformers · BGE · FAISS · BM25 · Qwen 2.5 · Gradio</div>
+    </article>
+
+    <article class="card">
+      <span class="tag">Data Science · ML</span>
+      <h3>AC Market &amp; Sales Intelligence Platform</h3>
+      <p>An end-to-end analysis of mini-split air conditioner listings, turning raw price observations into market and pricing insight.</p>
+      <div class="metrics">
+        <span class="metric">25,761 observations</span>
+        <span class="metric">12 markets</span>
+        <span class="metric">431 products</span>
+        <span class="metric">R² 0.870</span>
+        <span class="metric">MAE $36.94</span>
+      </div>
+      <ul>
+        <li>Random Forest price prediction, Isolation Forest anomaly detection (385 flagged) and K-Means product segmentation</li>
+        <li>Interactive geospatial market maps and an executive KPI report</li>
+        <li>Scoped honestly to listed prices, not verified transactions</li>
+      </ul>
+      <div class="stack">Python · Pandas · Scikit-learn · Folium · Plotly · NLP</div>
+    </article>
+
+    <article class="card">
+      <span class="tag">AI Automation · Agents</span>
+      <h3>AI Data Analyst Chatbot</h3>
+      <p>A conversational agent that answers natural-language questions about live Google Sheets data instead of manual searching.</p>
+      <ul>
+        <li>AI Agent with Gemini, Google Sheets integration and a calculator tool for reliable numerical answers</li>
+        <li>Chat interface for real-time exploration of spreadsheet data</li>
+      </ul>
+      <div class="stack">n8n · Google Gemini · Google Sheets API · AI Agents</div>
+    </article>
+
+    <article class="card">
+      <span class="tag">Exploratory Data Analysis</span>
+      <h3>Zomato Bangalore Restaurant Analysis</h3>
+      <p>Exploratory analysis of restaurant listings to understand how ratings, cuisines, pricing and online ordering differ across the city.</p>
+      <div class="metrics">
+        <span class="metric">41,263 cleaned records</span>
+        <span class="metric">58.87% online ordering</span>
+      </div>
+      <ul>
+        <li>Cleaned missing values, standardized ratings and grouped low-frequency categories</li>
+        <li>Mapped restaurant distribution, cuisine popularity and cost per person</li>
+      </ul>
+      <div class="stack">Python · Pandas · Seaborn · Matplotlib · Plotly</div>
+    </article>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div>
+      <h4>AI &amp; Agents</h4>
+      <p>RAG, LLM agents, prompt engineering, hybrid retrieval, reranking, groundedness evaluation, n8n, MCP, Gemini, OpenAI and Claude APIs</p>
+    </div>
+    <div>
+      <h4>Machine Learning &amp; Data</h4>
+      <p>Supervised and unsupervised learning, feature engineering, model evaluation, EDA, Pandas, NumPy, Scikit-learn, SQL, Power BI</p>
+    </div>
+    <div>
+      <h4>Languages &amp; Tools</h4>
+      <p>Python, SQL, FAISS, Hugging Face, Gradio, DuckDB, Plotly, Excel</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="exp">
+    <h3>LLM Post-Training Intern, Ethara AI</h3>
+    <p>January 2026 to May 2026. Data preparation and evaluation for AI projects supporting LLM post-training workflows, including data quality assessment.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu">
+    <h3>B.Tech, Computer Science &amp; Engineering</h3>
+    <p>Jamia Hamdard University, 2022 to 2026</p>
+  </div>
+</section>
+
+<footer>
+  <p>Zain Ahmed · New Delhi, India · <a href="mailto:zain13019@gmail.com" style="color:inherit">zain13019@gmail.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
